@@ -27,3 +27,19 @@ Atualmente em desenvolvimento incremental (Fase 1).
    ```bash
    git clone https://github.com/waldersonjr07/leitor_libras.git
    cd leitor_libras
+
+2. Crie o ambiente virtual:
+   ```bash
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+
+3. Instale as dependências atuais:
+   ```bash
+   pip install opencv-python numpy
+
+4. Execute o script:
+   ```bash
+   python main.py
+
+5. Encerrar:
+   Pressione `q` com a janela da câmera em foco para encerrar.
