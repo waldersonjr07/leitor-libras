@@ -7,7 +7,7 @@ Pipeline de Visão Computacional e Machine Learning em Python para reconheciment
 Atualmente em desenvolvimento incremental (Fase 1).
 
 - [x] **Fase 1 (Base):** Captura de webcam em tempo real com OpenCV (imagem colorida, espelhamento horizontal e preparação de frame em RGB).
-- [ ] **Fase 1 (Conclusão):** Integração do MediaPipe Hands para detecção e renderização dos 21 landmarks da mão.
+- [x] **Fase 1 (Conclusão):** Integração do MediaPipe Hands para detecção e renderização dos 21 landmarks da mão.
 - [ ] **Fase 2:** Normalização espacial das coordenadas (relativas ao pulso e invariantes à escala).
 - [ ] **Fase 3:** Script coletor de dataset em CSV.
 - [ ] **Fase 4:** Treinamento e avaliação do classificador (`RandomForestClassifier`).
